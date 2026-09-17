@@ -16,7 +16,7 @@ New to Wavelet?
 
 Start here.
 
-**[Getting Started]**
+**[Getting Started](get_started.md)**
 
 Set up everything you need to build and run Wavelet from scratch.
 
@@ -35,7 +35,7 @@ You'll find:
 
 ---
 
-## 🧩 The Wavelet Ecosystem
+## The Wavelet Ecosystem
 
 Wavelet isn't just one program.
 
